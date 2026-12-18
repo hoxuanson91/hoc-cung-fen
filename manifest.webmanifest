@@ -1,0 +1,17 @@
+{
+  "name": "Học cùng Fen",
+  "short_name": "Học cùng Fen",
+  "description": "App học vui cho bé 2–4 tuổi cùng Em Fen",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF4D6",
+  "theme_color": "#FFE9B8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
