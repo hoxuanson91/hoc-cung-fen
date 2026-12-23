@@ -1,6 +1,6 @@
 // Học cùng Fen – lưu app để dùng được cả khi không có mạng.
 // Mỗi lần sửa app, tăng số phiên bản dưới đây (v2 -> v3...).
-const CACHE = "hoc-cung-fen-v3";
+const CACHE = "hoc-cung-fen-v4";
 const FILES = ["./", "index.html", "manifest.webmanifest",
   "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
 

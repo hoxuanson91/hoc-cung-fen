@@ -100,7 +100,31 @@ CÁC BÀI HỌC
 --------------------------------------------------------------
 Con vật · Màu sắc · Số đếm · Hình dạng · Trái cây · Xe cộ ·
 Gia đình · Cơ thể · So sánh (to – nhỏ, nhiều – ít) ·
-Chữ cái (29 chữ tiếng Việt, mở khi chọn bé 4 tuổi) · Bong bóng
+Chữ cái (29 chữ tiếng Việt, mở khi chọn bé 4 tuổi)
+Chạm vào một thẻ để xem THẺ LỚN, vuốt trái/phải để xem tiếp.
+
+--------------------------------------------------------------
+TRÒ CHƠI (bản 1.3 "Fen Vui Chơi")
+--------------------------------------------------------------
+Ở trang chính, chạm ô "Trò chơi":
+  🙈 Ú òa        – chạm bụi cây tìm bạn thú đang trốn
+  🎹 Đàn vui     – chạm phím để đàn; nút 🎵 để nghe Fen đàn
+  🖍️ Vẽ ngón tay – vẽ bằng ngón tay, ⭐ để đóng dấu, 🧽 để xoá
+  🥕 Cho thú ăn  – kéo (hoặc chạm) đồ ăn đúng cho bạn thú
+  👤 Tìm bóng    – chọn cái bóng giống hình
+  🃏 Lật thẻ     – tìm 2 thẻ giống nhau (từ 3 tuổi)
+  🫧 Bong bóng   – chọc bong bóng nghe tên màu
+Trò chơi không có "thua": bé chọn sai, Fen chỉ nhắc nhẹ và gợi ý.
+
+SỔ STICKER: cứ 3 ⭐ bé được 1 sticker mới (24 sticker).
+Chạm vào ô ⭐ ở góc trên hoặc ô "Sổ sticker" để xem.
+
+CHẠM VÀO FEN: Fen cười khúc khích và nói chuyện với bé.
+
+XOAY NGANG: xoay iPhone ngang là app tự sắp lại (cần tắt
+"Khoá xoay màn hình" trong Trung tâm điều khiển của iPhone).
+
+NHẠC NỀN: bật trong khu ba mẹ › Âm thanh › Nhạc nền (mặc định tắt).
 
 --------------------------------------------------------------
 KHI CÓ BẢN MỚI
